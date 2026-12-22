@@ -2,6 +2,8 @@
 *.d
 
 # Object files
+obj/
+bin/
 *.o
 *.ko
 *.obj
@@ -53,3 +55,6 @@ dkms.conf
 
 # debug information files
 *.dwo
+
+# editor
+*.vim
